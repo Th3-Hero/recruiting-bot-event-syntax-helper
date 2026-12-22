@@ -10,7 +10,7 @@ jobs:
     with:
       cache: "npm"
       node-version: "22"
-      private-npm-registry: ${{ vars.PRIVATE_NPM_REGISTRY }}
+      private-npm-registry: ${{ vars.PRIVATE_SERVER_BASE }}/${{ vars.PRIVATE_NPM_REPOSITORY }}
       scope: "@th3-hero"
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
