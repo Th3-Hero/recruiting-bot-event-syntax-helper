@@ -14,3 +14,4 @@ jobs:
     uses: Th3-Hero/github-workflows-and-actions/.github/workflows/eslint.yml@main
     with:
       node-version: "22"
+      package-manager: 'yarn'
